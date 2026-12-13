@@ -1,0 +1,34 @@
+{
+    "name": "chancelito/laravel-whatsapp-payloads",
+    "description": "Typed payload formatting for the Meta WhatsApp Business Cloud API (outbound messages and inbound webhooks), built on spatie/laravel-data.",
+    "keywords": ["laravel", "whatsapp", "whatsapp-business", "cloud-api", "meta", "webhook", "spatie", "laravel-data"],
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "spatie/laravel-data": "^4.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0|^10.0",
+        "phpunit/phpunit": "^10.5|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Chancelito\\WhatsApp\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Chancelito\\WhatsApp\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

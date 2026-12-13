@@ -1,0 +1,15 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Chancelito\WhatsApp\Data\Inbound;
+
+use Spatie\LaravelData\Data;
+
+class ProfileName extends Data
+{
+    public function __construct(
+        public ?string $name = null,
+    ) {
+    }
+}
